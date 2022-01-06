@@ -11,10 +11,10 @@
 
 * [API Reference](https://github.com/jiayeeee/netflixtown-openapi/wiki/API-Reference)
 
-## Communication
+## 沟通
 
 * [FAQ](https://github.com/jiayeeee/netflixtown-openapi/wiki/FAQ)
 
-## Information
+## 信息展示
 
 * [Change Log](https://github.com/jiayeeee/netflixtown-openapi/wiki/CHANGELOG)
