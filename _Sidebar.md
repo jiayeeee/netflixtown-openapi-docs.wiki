@@ -4,7 +4,7 @@
 
 ## 基础信息
 
-* [基础接口](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [基础接口](https://github.com/jiayeeee/netflixtown-openapi/wiki/%E5%9F%BA%E7%A1%80%E6%8E%A5%E5%8F%A3)
 * [基础数据](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 
 ## 订单信息
