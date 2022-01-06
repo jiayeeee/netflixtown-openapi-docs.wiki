@@ -13,8 +13,8 @@
 
 ## Communication
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
+* [FAQ](https://github.com/jiayeeee/netflixtown-openapi/wiki/FAQ)
 
 ## Information
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [Change Log](https://github.com/jiayeeee/netflixtown-openapi/wiki/CHANGELOG)
