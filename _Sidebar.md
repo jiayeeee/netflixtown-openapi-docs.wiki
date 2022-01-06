@@ -3,7 +3,7 @@
 * [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
     * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [签名验证](https://github.com/jiayeeee/netflixtown-openapi/wiki/%E7%AD%BE%E5%90%8D%E9%AA%8C%E8%AF%81)
 
 ## 基础信息
 
