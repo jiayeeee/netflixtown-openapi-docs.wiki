@@ -9,7 +9,7 @@
 
 ## 订单信息
 
-* [api](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [API Reference](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 
 ## Communication
 
