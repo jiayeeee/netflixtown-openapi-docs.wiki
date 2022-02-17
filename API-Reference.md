@@ -56,3 +56,91 @@
   "success": true
 }
 ```
+
+
+## 统计信息
+> GET /api/v1/statistics
+
+|  参数名   | 类型 | 必填 | 描述 | 取值范围 |
+|  ----  | ----  | ----  | ----  | ----  |
+| phoneNumbers | 字符串 | true | 所要查询的手机号码列表，多个以逗号分隔 | -- |
+
+```
+{
+    "data": [
+      [
+        {
+          "phoneNumber": "11188888977",
+          "statistics": [
+            {
+              "day": 20220118,
+              "invitedUserCount": 21,
+              "allInvitedUserCount": 37,
+              "orderCount": 13,
+              "orderAmount": 285.60,
+              "rebateAmount": 42.87,
+              "firstOrderCount": 0,
+              "firstOrderAmount": 0.00,
+              "renewOrderCount": 13,
+              "renewOrderAmount": 285.60,
+              "categoryStatistics": [
+                {
+                  "type": "Netflix",
+                  "count": 12,
+                  "amount": 264.6
+                },
+                {
+                  "type": "Hbogo",
+                  "count": 1,
+                  "amount": 21
+                }
+              ]
+            },
+            {
+              "day": 20220216,
+              "invitedUserCount": 4,
+              "allInvitedUserCount": 531,
+              "orderCount": 4,
+              "orderAmount": 121.50,
+              "rebateAmount": 18.23,
+              "firstOrderCount": 0,
+              "firstOrderAmount": 0.00,
+              "renewOrderCount": 4,
+              "renewOrderAmount": 121.50,
+              "categoryStatistics": [
+                {
+                  "type": "Netflix",
+                  "count": 4,
+                  "amount": 121.5
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "phoneNumber": "11188888976",
+          "statistics": [
+            {
+              "day": 20220214,
+              "invitedUserCount": 0,
+              "allInvitedUserCount": 2,
+              "orderCount": 0,
+              "orderAmount": 0.00,
+              "rebateAmount": 0.00,
+              "firstOrderCount": 0,
+              "firstOrderAmount": 0.00,
+              "renewOrderCount": 0,
+              "renewOrderAmount": 0.00,
+              "categoryStatistics": [
+              ]
+            }
+          ]
+        }
+      ]
+    ],
+    "msg": "成功",
+    "success": true
+  }
+```
