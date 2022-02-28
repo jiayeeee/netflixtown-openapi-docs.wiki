@@ -21,8 +21,10 @@
           "endTime": 1644044570000,
           "account": "wsoh2616@21cn.com",
           "password": "baccbc",
-          "seatNumber": 1,
-          "accountType": "Netflix"
+          "seatNumber": "3",
+          "accountType": "Netflix",
+          "orderAmount": "11",
+          "rebateAmount": "1.1"
         },
         {
           "mobile": "13922118976",
@@ -31,8 +33,10 @@
           "endTime": 1649160976000,
           "account": "cpkh7421@21cn.com",
           "password": "bacdaa",
-          "seatNumber": 6,
-          "accountType": "Disney+"
+          "seatNumber": "1,2",
+          "accountType": "Disney+",
+          "orderAmount": "35",
+          "rebateAmount": "3.0"
         }
       ]
     },
