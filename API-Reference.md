@@ -51,7 +51,9 @@
           "account": "liyanggui4407z@163.com",
           "password": "3p3s9f",
           "seatNumber": 4,
-          "accountType": "Netflix"
+          "accountType": "Netflix",
+          "orderAmount": "112",
+          "rebateAmount": "1.12"
         }
       ]
     }
